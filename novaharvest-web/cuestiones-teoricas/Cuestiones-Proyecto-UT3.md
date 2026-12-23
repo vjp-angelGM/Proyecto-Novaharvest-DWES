@@ -395,7 +395,7 @@ Por lo tanto, la variable <u>**NO CONSERVA**</u> su valor entre peticiones.
 
 **Respuesta**:
 
-En `SurplusModel` está el HTML que recoge los calculos de `Surplus.cshtml.cs` y con el `_Layout.cshtml` renderiza la página que visualiza el usuario.
+En `SurplusModel` está el HTML que recoge los calculos de `Surplus.cshtml.cs` y con el `_Layout.cshtml` renderiza la página que visualiza el usuario. Los objetos `SurplusModel` que se crean son 3, pero solo viven hasta que el usuario cierra la página.
 
 #### Surplus.cshtml.cs
 ![alt text](image.png)

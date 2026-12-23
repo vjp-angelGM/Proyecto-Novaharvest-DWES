@@ -31,3 +31,36 @@ D:\2daw\Proyecto\Proyecto Clonado\Proyecto-Novaharvest-DWES\novaharvest-web\back
 D:\2daw\Proyecto\Proyecto Clonado\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\NovaHarvest.Web.genruntimeconfig.cache
 D:\2daw\Proyecto\Proyecto Clonado\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\ref\NovaHarvest.Web.dll
 D:\2daw\Proyecto\Proyecto Clonado\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\compressed\cbg3br4vh6-{0}-njfmqko323-njfmqko323.gz
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\bin\Debug\net10.0\appsettings.json
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\bin\Debug\net10.0\NovaHarvest.Web.staticwebassets.endpoints.json
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\bin\Debug\net10.0\NovaHarvest.Web.staticwebassets.runtime.json
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\bin\Debug\net10.0\NovaHarvest.Web.exe
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\bin\Debug\net10.0\NovaHarvest.Web.deps.json
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\bin\Debug\net10.0\NovaHarvest.Web.runtimeconfig.json
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\bin\Debug\net10.0\NovaHarvest.Web.dll
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\bin\Debug\net10.0\NovaHarvest.Web.pdb
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\NovaHarvest.Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\NovaHarvest.Web.AssemblyInfoInputs.cache
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\NovaHarvest.Web.AssemblyInfo.cs
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\NovaHarvest.Web.csproj.CoreCompileInputs.cache
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\NovaHarvest.Web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\NovaHarvest.Web.RazorAssemblyInfo.cache
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\NovaHarvest.Web.RazorAssemblyInfo.cs
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\NovaHarvest.Web.sourcelink.json
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\scopedcss\bundle\NovaHarvest.Web.styles.css
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\compressed\cbg3br4vh6-{0}-njfmqko323-njfmqko323.gz
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\NovaHarvest.Web.dll
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\refint\NovaHarvest.Web.dll
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\NovaHarvest.Web.pdb
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\NovaHarvest.Web.genruntimeconfig.cache
+C:\Users\angel\Desktop\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\obj\Debug\net10.0\ref\NovaHarvest.Web.dll

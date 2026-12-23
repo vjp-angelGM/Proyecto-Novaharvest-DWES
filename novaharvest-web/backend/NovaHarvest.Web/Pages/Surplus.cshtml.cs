@@ -10,11 +10,11 @@ public class SurPlusModel : PageModel
     private const int ShelfLifeDays = 7;
     private const int LowStockKg = 50;
 
-    public SurPlus Surplus { get; } = new()
+    public Surplus Surplus { get; } = new()
     {
-        Product = "Cereza Picota",
+        Name = "Cereza Picota",
         Producer = "Huerta de los castaños",
-        Village = "Cabezuela del Valle",
+        Town = "Cabezuela del Valle",
         HarvestDate = DateTime.Today.AddDays(-6),
         AvailableKg = 343,
         ReservedKg = 120,
@@ -47,6 +47,7 @@ public class SurPlusModel : PageModel
         IsSoldOut = RemainingKg <= 0;
 
         IsUrgent = RemainingDays <= 2 && RemainingKg > 0;
+        
 
         if (IsSoldOut)
         {

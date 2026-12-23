@@ -1,0 +1,37 @@
+@page "/catalog"
+@model CatalogModel
+
+@{
+    ViewData["Title"] = "Catálogo";
+}
+<h1>Catálogo de excedentes</h1>
+<table>
+    <caption>Excedentes publicados</caption>
+    <thead>
+        <tr>
+            <th>Nº</th>
+            <th>Producto</th>
+            <th>Categoria</th>
+            <th>Pueblo</th>
+            <th>Kilos Restantes</th>
+            <th>Precio Excedente</th>
+            <th>Estado</th>
+        </tr>
+    </thead>
+    <tbody>
+        @for (int i = 0; i < Model.Surpluses.Count; i++)
+        {
+             var surplus = Model.Surpluses[i];
+
+            <tr>
+                <td>@(i + 1)</td>
+                <td>@surplus.Name</td>
+                <td>@surplus.Category</td>
+                <td>@surplus.Town</td>
+                <td>@surplus.RemainingKg kg</td>
+                <td>@surplus.SurplusPrice.ToString("N2") €</td>
+                <td>@surplus.Status</td>
+            </tr>
+        }
+    </tbody>
+</table>

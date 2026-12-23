@@ -1,0 +1,6 @@
+E:\2daw\Proyecto\Proyecto Clonado\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\publish-homedroid\appsettings.Development.json
+E:\2daw\Proyecto\Proyecto Clonado\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\publish-homedroid\appsettings.json
+E:\2daw\Proyecto\Proyecto Clonado\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\publish-homedroid\NovaHarvest.Web.dll
+E:\2daw\Proyecto\Proyecto Clonado\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\publish-homedroid\NovaHarvest.Web.deps.json
+E:\2daw\Proyecto\Proyecto Clonado\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\publish-homedroid\NovaHarvest.Web.runtimeconfig.json
+E:\2daw\Proyecto\Proyecto Clonado\Proyecto-Novaharvest-DWES\novaharvest-web\backend\NovaHarvest.Web\publish-homedroid\NovaHarvest.Web.pdb
